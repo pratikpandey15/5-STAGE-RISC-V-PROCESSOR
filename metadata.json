@@ -1,0 +1,6 @@
+{
+  "name": "RV32I Pipeline Lab",
+  "description": "Interactive 5-stage pipelined RISC-V (RV32I) processor simulator, waveform analyzer, verification bench, and synthesizable Verilog HDL repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
